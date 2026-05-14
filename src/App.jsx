@@ -17,14 +17,14 @@ function App(){
           <Link to='/Features'> Features </Link>
           <Link to='/Community'> Community </Link>
           <Link to='/Blog'> Blog </Link>
-          <Link to='/Pricing'> Pricing </Link>
+          <Link to='/Home'> Pricing </Link>
         </nav>
         <Routes>
           <Route path='/'element={<Home/>}/>
           <Route path='/Features'element={<Features/>}/>
           <Route path='/Community'element={<Community/>}/>
           <Route path='/Blog'element={<Blog/>}/>
-          <Route path='/Pricing'element={<Pricing/>}/>
+          <Route path='/Home'element={<Home/>}/>
         </Routes>
       </BrowserRouter>
     </>
