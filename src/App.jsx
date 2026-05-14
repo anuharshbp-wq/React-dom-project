@@ -1,6 +1,9 @@
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
 import Home from './Pages/Home'
 import Features from './Pages/Features'
+import Community from './Pages/Community'
+import Blog from './Pages/Blog'
+import Pricing from './Pages/Pricing'
 
 import './App.css'
 
@@ -9,6 +12,7 @@ function App(){
     <>
       <BrowserRouter> 
         <nav>
+          <img src='/images/images.jpg'/>
           <Link to='/'> Home </Link>
           <Link to='/Features'> Features </Link>
           <Link to='/Community'> Community </Link>
@@ -27,4 +31,4 @@ function App(){
   )
 }
 
-export default App
+export default App;
